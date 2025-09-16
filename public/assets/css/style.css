@@ -1,0 +1,138 @@
+.my-form {
+    width: 100%;
+    
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+}
+
+/* تنسيق العنوان */
+.my-form label {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+    display: inline-block;
+}
+
+/* تنسيق حقل الإدخال */
+.my-form .form-control {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-top: 5px;
+    font-size: 16px;
+}
+
+.my-form .form-control:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+/* تنسيق زر تحميل الملف */
+.my-form .form-control-file {
+    margin-top: 5px;
+    width: 100%;
+    font-size: 16px;
+}
+
+/* إضافة مسافة بين الحقول */
+.my-form .form-group {
+    margin-bottom: 15px;
+}
+.category-container {
+    width: 100% ;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* تنسيق عنوان الفئة */
+.category-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.category-header img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.category-header h2 {
+    font-size: 1.5em;
+    margin: 0;
+}
+
+/* تنسيق قائمة المنتجات */
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* تنسيق صندوق المنتج */
+.product-item {
+    background-color: #f3f3f3;
+    border-radius: 8px;
+    padding: 15px;
+    width: 200px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.product-item:hover {
+    transform: scale(1.05);
+}
+
+/* تنسيق صورة المنتج */
+.product-item img {
+    width: 100%;
+    height: 150px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.product-item h3 {
+    font-size: 1.2em;
+    margin: 10px 0 5px;
+}
+
+/* تنسيق السعر */
+.product-item p {
+    font-size: 1.2em;
+    color: #333;
+    margin: 0;
+}
+.dashboard-container {
+    width: 80%;
+    margin: auto;
+}
+
+
+.charts {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+canvas {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin: 20px;
+}
+.actions-container {
+    display: flex;
+    gap: 5px;
+}
